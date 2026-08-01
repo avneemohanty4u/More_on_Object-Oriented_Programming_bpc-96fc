@@ -1,16 +1,17 @@
 # 1) Create a class named `pair_elements`.
 target=int(input("Select a number : "))
-class Pair_elements():
+class Pair_elements:
     def twosum(self,nums,target):
         lookup={}
         for i,num in  enumerate(nums):
-            if num not in lookup:
-                target-num==i
-            else:
-                return (lookup[num],i)
+            if target-num in lookup:
+                print(lookup)
+                return lookup[target-num],i 
+            lookup[num]=i
 obj=Pair_elements()
-print(obj.twosum({10,20,30,40,50,60,70},target))
-             
+index1,index2=obj.twosum([10,20,30,40,50,60,70],target)
+print("index1 :",index1)
+print("index2 :",index2)
 # 2) Inside the class, define a method `twoSum(self, nums, target)`:
 #    (This method finds two numbers in `nums` whose sum equals `target`
 #     and returns their index positions.)
